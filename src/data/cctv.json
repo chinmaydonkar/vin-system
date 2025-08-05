@@ -1,0 +1,30 @@
+[
+  {
+    "name": "CP Plus Dome Camera",
+    "brand": "CP Plus",
+    "price": "₹2,500 – ₹4,500",
+    "stock": "Out of Stock",
+    "image": "/images/cctv/cpplus.jpg"
+  },
+  {
+    "name": "4Channel DVR",
+    "brand": "Dahua ",
+    "price": "₹2,000 – ₹8,000",
+    "stock": "In Stock",
+    "image": "/images/cctv/dvr.jpg"
+  },
+  {
+    "name": "Dahua CCTV Kit",
+    "brand": "Dahua",
+    "price": "₹6,000 – ₹10,000",
+    "stock": "In Stock",
+    "image": "/images/cctv/dahua.jpg"
+  },
+  {
+    "name": "Copper CCTV Cable ",
+    "brand": "CP Plus",
+    "price": "₹1,000 – ₹2,500",
+    "stock": "In Stock",
+    "image": "/images/cctv/cable.jpg"
+  }
+]

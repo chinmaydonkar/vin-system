@@ -1,0 +1,27 @@
+[
+  {
+    "name": "laptops",
+    "label": "Laptops",
+    "image": "/images/categories/laptops.jpg"
+  },
+  {
+    "name": "desktops",
+    "label": "Desktops",
+    "image": "/images/categories/desktops.jpg"
+  },
+  {
+    "name": "printers",
+    "label": "Printers",
+    "image": "/images/categories/printers.jpg"
+  },
+  {
+    "name": "cctv",
+    "label": "CCTV",
+    "image": "/images/categories/cctv.jpg"
+  },
+  {
+    "name": "accessories",
+    "label": "Accessories",
+    "image": "/images/categories/accessories.jpg"
+  }
+]

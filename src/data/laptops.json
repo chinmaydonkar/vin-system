@@ -1,0 +1,44 @@
+[
+  {
+    "name": "HP Laptop",
+    "brand": "HP",
+    "price": "₹35,000 – ₹90,000",
+    "stock": "In Stock",
+    "image": "/images/laptops/hp.jpg"
+  },
+  {
+    "name": "Dell Laptop",
+    "brand": "Dell",
+    "price": "₹30,000 – ₹90,000",
+    "stock": "Limited Stock",
+    "image": "/images/laptops/dell.jpg"
+  },
+  {
+    "name": "Lenovo Laptop",
+    "brand": "Lenovo",
+    "price": "₹35,000 – ₹90,000",
+    "stock": "In Stock",
+    "image": "/images/laptops/lenovo.jpg"
+  },
+  {
+    "name": "Asus Laptop",
+    "brand": "Asus",
+    "price": "₹35,000 – ₹90,000",
+    "stock": "In Stock",
+    "image": "/images/laptops/asus.jpg"
+  },
+  {
+    "name": "Acer Laptop",
+    "brand": "Acer",
+    "price": "₹35,000 – ₹90,000",
+    "stock": "Limited Stock",
+    "image": "/images/laptops/acer.jpg"
+  },
+  {
+    "name": "MacBook",
+    "brand": "Apple",
+    "price": "₹90,000 – ₹1,50,000",
+    "stock": "Out of Stock",
+    "image": "/images/laptops/macbook.jpg"
+  }
+]

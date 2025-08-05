@@ -1,0 +1,20 @@
+{
+  "laptops": [
+    {
+      "id": "l1",
+      "name": "HP Pavilion 14",
+      "price": "₹58,999",
+      "image": "/images/hp-pavilion.jpg",
+      "specs": "Intel i5, 8GB RAM, 512GB SSD"
+    }
+  ],
+  "printers": [
+    {
+      "id": "p1",
+      "name": "Canon MF3010",
+      "price": "₹11,499",
+      "image": "/images/canon-mf3010.jpg",
+      "specs": "Laser B/W, USB"
+    }
+  ]
+}

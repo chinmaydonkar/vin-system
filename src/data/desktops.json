@@ -1,0 +1,30 @@
+[
+  {
+    "name": "HP Desktop",
+    "brand": "HP",
+    "price": "₹35,000 – ₹60,000",
+    "stock": "In Stock",
+    "image": "/images/desktops/hp.jpg"
+  },
+  {
+    "name": "Assembled Desktop",
+    "brand": "Assembled",
+    "price": "₹10,000 – ₹60,000",
+    "stock": "Limited Stock",
+    "image": "/images/desktops/assembled.jpg"
+  },
+  {
+    "name": "Lenovo Desktop",
+    "brand": "Lenovo",
+    "price": "₹38,000 – ₹58,000",
+    "stock": "Limited Stock",
+    "image": "/images/desktops/lenovo.jpg"
+  },
+  {
+    "name": "Asus Desktop",
+    "brand": "Asus",
+    "price": "₹42,000 – ₹70,000",
+    "stock": "Out of Stock",
+    "image": "/images/desktops/asus.jpg"
+  }
+]

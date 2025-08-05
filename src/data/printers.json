@@ -1,0 +1,30 @@
+[
+  {
+    "name": "HP Smart Tank",
+    "brand": "HP",
+    "price": "₹12,000 – ₹60,000",
+    "stock": "In Stock",
+    "image": "/images/printers/hp.jpg"
+  },
+  {
+    "name": "Canon Laser Printer",
+    "brand": "Canon",
+    "price": "₹10,000 – ₹20,000",
+    "stock": "Limited Stock",
+    "image": "/images/printers/canon.jpg"
+  },
+  {
+    "name": "Epson Eco Tank",
+    "brand": "Epson",
+    "price": "₹9,000 – ₹15,000",
+    "stock": "Out of Stock",
+    "image": "/images/printers/epson.jpg"
+  },
+  {
+    "name": "Brother Ink Tank",
+    "brand": "Brother",
+    "price": "₹11,000 – ₹19,000",
+    "stock": "In Stock",
+    "image": "/images/printers/brother.jpg"
+  }
+]

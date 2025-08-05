@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Rapoo Keyboard, Mouse ",
+    "brand": "Rapoo",
+    "price": "₹500 – ₹2,000",
+    "stock": "In Stock",
+    "image": "/images/accessories/rapoo.jpg"
+  },
+  {
+    "name": "HP Keyboard, Mouse",
+    "brand": "Dell",
+    "price": "₹900 – ₹2,200",
+    "stock": "In Stock",
+    "image": "/images/accessories/hp.jpg"
+  },
+  {
+    "name": "HP USB Headset",
+    "brand": "HP",
+    "price": "₹1,200 – ₹2,000",
+    "stock": "Limited Stock",
+    "image": "/images/accessories/headset.jpg"
+  },
+  {
+    "name": "iBall UPS",
+    "brand": "iBall ",
+    "price": "₹2,500 – ₹3,500",
+    "stock": "In Stock",
+    "image": "/images/accessories/iball.jpg"
+  },
+  {
+    "name": "Brother Toner ",
+    "brand": "Brother",
+    "price": "₹1,000 – ₹2,000",
+    "stock": "In Stock",
+    "image": "/images/accessories/brother.jpg"
+  },
+  {
+    "name": "Honeywell USB Hub ",
+    "brand": "Honeywell",
+    "price": "₹500 – ₹1,500",
+    "stock": "In Stock",
+    "image": "/images/accessories/honeywell.jpg"
+  }
+]
